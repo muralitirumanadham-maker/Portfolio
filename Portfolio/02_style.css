@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Light mode */
+body.light {
+    background: white;
+    color: black;
+}
+
+/* Particles */
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Navbar */
+nav {
+    text-align: center;
+    background: #1e293b;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Skills */
+.skill {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background: #334155;
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    background: #1e293b;
+    padding: 20px;
+    width: 250px;
+}
+
+/* Certificates Grid */
+.certificates {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* Popup */
+#popup {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#popup img {
+    max-width: 60%;
+}
+
+/* Animation */
+.fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .certificates{
+        grid-template-columns: repeat(2,1fr);
+    }
+}

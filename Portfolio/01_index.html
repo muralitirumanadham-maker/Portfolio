@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murali Krishna Portfolio</title>
+
+<link rel="stylesheet" href="02_style.css">
+
+<!-- Particles -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+<h1>Murali Krishna</h1>
+<p>AI & Data Science | Cricketer | Developer</p>
+<button id="toggle">🌙</button>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="fade">
+<h2>About Me</h2>
+<p>AI & Data Science student passionate about coding and real-world projects.</p>
+</section>
+
+<section id="skills" class="fade">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+</div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="fade">
+<h2>Projects</h2>
+
+<div class="projects-container">
+
+<div class="project-card">
+<h3>Tic Tac Toe Game</h3>
+<p>Python-based game demonstrating logic building.</p>
+<a href="https://github.com/muralitirumanadham-maker/TIC-TAC-TOE" target="_blank">
+View Project
+</a>
+</div>
+
+<div class="project-card">
+<h3>Chat Bot</h3>
+<p>Python chatbot simulating AI conversation.</p>
+<a href="https://github.com/muralitirumanadham-maker/Chat-bot" target="_blank">
+View Project
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates" class="fade">
+<h2>Certificates</h2>
+
+<div class="certificates">
+
+<div class="card">
+<img src="images/AI Appreciate.jpeg" onclick="openImage(this)">
+<p>AI Appreciate</p>
+</div>
+
+<div class="card">
+<img src="images/AI Appreciate2.jpeg" onclick="openImage(this)">
+<p>AI Appreciate 2</p>
+</div>
+
+<div class="card">
+<img src="images/AI Tools workshop.jpeg" onclick="openImage(this)">
+<p>AI Tools</p>
+</div>
+
+<div class="card">
+<img src="images/Career Guidance.jpeg" onclick="openImage(this)">
+<p>Career Guidance</p>
+</div>
+
+<div class="card">
+<img src="images/cricket.jpeg" onclick="openImage(this)">
+<p>Cricket</p>
+</div>
+
+<div class="card">
+<img src="images/java assessment.jpeg" onclick="openImage(this)">
+<p>Java</p>
+</div>
+
+<div class="card">
+<img src="images/Plasmid Internship.jpeg" onclick="openImage(this)">
+<p>Internship</p>
+</div>
+
+</div>
+</section>
+
+<!-- ✅ POPUP -->
+<div id="popup" onclick="closeImage()">
+<img id="popup-img">
+</div>
+
+<section id="contact" class="fade">
+<h2>Contact</h2>
+<p>Email: muralitirumandham@gmail.com</p>
+<p><a href="https://github.com/muralitirumanadham-maker" target="_blank">GitHub</a></p>
+<p><a href="https://www.linkedin.com/in/muralikrishna165/" target="_blank">LinkedIn</a></p>
+</section>
+
+<footer>
+<p>© 2026 Murali Krishna | Portfolio</p>
+</footer>
+
+<script src="03_script.js"></script>
+
+</body>
+</html>
